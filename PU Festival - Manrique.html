@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PU Festival & Student Day</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #e0f7fa;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background: #0277bd;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #80deea;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+      background: white;
+      margin: 20px auto;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 280px;
+      border-radius: 12px;
+      transition: transform 0.3s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    video {
+      margin-top: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .event-list {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .event-list li {
+      background: #b3e5fc;
+      margin: 10px auto;
+      padding: 12px;
+      border-radius: 8px;
+      width: 80%;
+      text-align: left;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #0277bd;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    .active {
+      color: #0288d1;
+    }
+
+    @media screen and (max-width: 600px) {
+      .gallery img {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎉 PU Festival & Student Day 2025 🎓</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About the Festival</h2>
+    <p>
+      The PU Festival and Student Day is a yearly celebration of talent,
+      creativity, and unity at Panpacific University. Students showcase
+      performances, cultural activities, and academic excellence through
+      different events organized by various departments. This event strengthens
+      camaraderie and highlights the vibrant student life that makes PU truly
+      exceptional.
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h2> Activity Highlights</h2>
+    <div class="gallery">
+      <img src="images\Festival 1.jpg" alt="Festival 1" />
+      <img src="images\Festival 2.jpg" alt="Festival 2" />
+      <img src="images\Festival 3.jpg" alt="Festival 3" />
+      <img src="images\Festival 4.jpg" alt="Festival 4" />
+      <img src="images\Festival 5.jpg" alt="Festival 5" />
+    </div>
+  </section>
+
+  <section id="video">
+    <h2> Festival Highlight Video</h2>
+    <video controls width="600">
+      <source src="video/Video Festival 1.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Panpacific University | Designed by [Adrian Kyle Manrique]</p>
+  </footer>
+
+  <script src="PU Fest JavaScipt.js"></script>
+</body>
+</html>
